@@ -1,0 +1,127 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+}
+nav{
+    display: flex;
+    gap: 25px;
+}
+a{
+    color: gray;
+    text-decoration: none;
+}
+a:hover{
+    color: purple;
+    transition: 0.5s;
+}
+.header-btn{
+    background-color: black;
+    color: white;
+    border: 1px solid grey;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+.header-btn:hover{
+    background-color: blueviolet;
+    color: blue;
+    border: 1px solid brown;
+    transition: 0.5s;
+}
+.logos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.text{
+    font-size: 30px;
+}
+.lok{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.lok2{
+    background-color: orange;
+    color: white;
+    border: 1px solid orangered;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.sl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:50px ;
+}
+.sl img{
+    width: 700px;
+}
+.kl{
+    display: flex;
+    justify-content: center;
+    gap: 190px;
+    font-size: 20px;
+}
+.yel{
+    background-color: orange;
+    border: 1px solid yellow;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.pik{
+    background-color: palevioletred;
+    border: 1px solid pink;
+    border: none;
+    border-radius: 12px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+.ci-img img{
+    width: 300px;
+}
+.gd p{
+     font-size: 20px;
+     display: flex;
+     justify-content: center;
+}
+.gd h1{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    gap: 30px;
+}
+.gd img{
+    width: 1520px;
+}
+.fd h1{
+    display: flex;
+    justify-content: center;
+    color: black;
+}
+.dsf{
+    width: auto;
+    height: auto;
+    background-color: black;
+    
+}
+.logos2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.nh h1,p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
